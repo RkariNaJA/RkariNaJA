@@ -1,6 +1,6 @@
 ### Hi, I'm Chayodom 👋
 
-**Junior developer in Thailand.** I build the business tools and data pipelines a garment manufacturer runs on: internal web apps, SQL Server pipelines, RPA bots and Dynamics AX 2012 support, built side by side with the merchandising, purchasing and warehouse teams who use them.
+**System Analyst in Thailand.** I build the business tools and data pipelines a garment manufacturer runs on: internal web apps, SQL Server pipelines, RPA bots and Dynamics AX 2012 support, built side by side with the merchandising, purchasing and warehouse teams who use them.
 
 <p>
   <img src="icons/react.svg" height="28" alt="React" title="React">&nbsp;
