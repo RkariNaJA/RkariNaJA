@@ -79,15 +79,21 @@ Real screenshots, with company data blurred. Each tool replaced a slow manual ch
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/RkariNaJA/Task-Tracking"><img src="img/web-tracking.jpg" alt="Web-Tracking"></a>
-      <b><a href="https://github.com/RkariNaJA/Task-Tracking">Web-Tracking</a></b>
+      <b><a href="https://github.com/RkariNaJA/Task-Tracking">Web-Tracking</a></b><br>
+      A small team's task tracker: each person keeps their own tasks current, the lead sees who is doing what and what is late on one dashboard.<br>
+      <sub>FastAPI · SQLite · JavaScript</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/RkariNaJA/BackTest-TradingView"><img src="img/backtest.jpg" alt="RSI Backtester"></a>
-      <b><a href="https://github.com/RkariNaJA/BackTest-TradingView">RSI Backtester</a></b>
+      <b><a href="https://github.com/RkariNaJA/BackTest-TradingView">RSI Backtester</a></b><br>
+      Tests an RSI trading rule on any crypto pair: a TradingView-style chart with buy/sell markers, profit and win rate, fees and slippage included.<br>
+      <sub>Node.js · Lightweight Charts · TradingView-API</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/RkariNaJA/News-Forum"><img src="img/news-forum.jpg" alt="News Forum"></a>
-      <b><a href="https://github.com/RkariNaJA/News-Forum">News Forum</a></b>
+      <b><a href="https://github.com/RkariNaJA/News-Forum">News Forum</a></b><br>
+      25 international news feeds in one page, with live market pages for crypto, stocks, Thai gold, BTC ETF flows and FedWatch. Runs on your own PC.<br>
+      <sub>Python · FastAPI · SQLite · JavaScript</sub>
     </td>
   </tr>
 </table>
